@@ -28,6 +28,6 @@ Feature: E-commerce Purchase Flow
   # -----------------------
   Scenario: Invalid login shows error
     Given I navigate to the login page
-    When I attempt to login with username "invalid_user" and password "wrong_password"
+    When I attempt to login with username "standard_user" and password "secretsauce"
     Then I should see an authentication error message
     And I should remain on the login page
